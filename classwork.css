@@ -1,0 +1,306 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5rem;
+}
+
+header,main{
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+header{
+    margin-bottom: 10px;
+    
+}
+nav a{
+    color: black;
+}
+
+.container{
+    width: 100%;
+    
+    height: auto;
+    padding: 10px;
+    margin-top: 10px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.box{
+    width: 40%;
+    min-height: 350px;
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+}
+.box p,
+.box span,
+.box div{
+    text-align: justify !important;
+}
+
+.box input{
+    width: 45px;
+    text-align: center;
+    height: 26px;
+    
+}
+
+#scontainer{
+    display: flex;
+    justify-content: center;
+    height: 152px;
+    padding-bottom: 100px;
+   
+    
+    
+    
+    
+}
+#sbox{
+    
+    display: flex;
+    flex-wrap: wrap;
+    height: 20px;
+    font-size: 15px;
+    
+    width: 174px;
+    
+}
+#navl{
+    background-color: rgba(211, 211, 211, 0.336);
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    outline: 0.5px solid black;
+    width: 150px;
+}
+
+
+
+.five-box{
+    position: relative;
+    top: 40px;
+    left: 8px;
+}
+
+.box label{
+    margin-left: 60px;
+}
+
+.tick{
+    transform: scale(0.5);
+    vertical-align: middle;
+}
+
+.sqtick{
+    transform: scale(0.5);
+    vertical-align: top;
+    
+}
+
+#sqtickk{
+    
+    width: 220px;
+    
+
+}
+
+.second .box{
+    min-height: 20px;
+    margin: 0 auto;
+    width: 80%;
+
+}
+
+section p:last-child{
+    text-align: center;
+    
+}
+
+#navll a{
+    color: red;
+}
+#navv{
+    color: black;
+}
+
+
+
+
+.smallimg{
+    width: 250px;
+    height: auto;
+    display: flex;
+    justify-content: flex-start;
+    margin-left: 50px;
+    padding-bottom: 7px;
+   
+}
+
+.linkrow{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.third{
+    text-align: left;
+    justify-content: center;
+    width: 85%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.third p,
+.third span,
+.third div{
+    text-align: justify !important;
+}
+
+.zero h1{
+    font-size: 70px;
+    padding: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.zero p{
+    padding: 15px;
+}
+
+footer{
+    text-align: center;
+}
+
+#foot a{
+    color: black;
+}
+
+
+@media (max-width: 575.98px) {
+    header, main {
+        width: 95%;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .zero h1 {
+        font-size: 36px;
+        padding: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .box {
+        width: 90%;
+        min-height: auto;
+    }
+
+    .smallimg {
+        flex-direction: column;
+        width: 100%;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    .linkrow {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {
+    header, main {
+        width: 85%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .zero h1 {
+        font-size: 50px;
+    }
+
+    .container {
+        gap: 1.2rem;
+    }
+
+    .box {
+        width: 80%;
+    }
+
+    .linkrow {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .third {
+        width: 90%;
+        padding: 10px;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+    header, main {
+        width: 75%;
+    }
+
+    .zero h1 {
+        font-size: 60px;
+    }
+
+    .container {
+        gap: 1.5rem;
+    }
+
+    .box {
+        width: 45%;
+    }
+
+    .third {
+        width: 80%;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
